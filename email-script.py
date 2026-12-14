@@ -6,7 +6,7 @@ from email.mime.multipart import MIMEMultipart
 
 smtp_server = 'smtp.gmail.com'
 sender_email = 'mckeags7@gmail.com'
-receiver_email = 'adrian.stringer@withintelligence.com' #'recipent@example.com'
+receiver_email = 'recipent@example.com'
 password = 'my_password'
 
 message = MIMEMultipart()
